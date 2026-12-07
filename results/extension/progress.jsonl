@@ -1,0 +1,8 @@
+{"config": "mmd_d_released_nb20", "event": "start", "t": 1796165402.3898041}
+{"config": "mmd_d_released_nb20", "event": "end", "returncode": 0, "seconds": 312.01}
+{"config": "mmd_d_table6_nb20", "event": "start", "t": 1796165714.405913}
+{"config": "mmd_d_table6_nb20", "event": "end", "returncode": 0, "seconds": 274.941}
+{"config": "mmd_o_released_nb20", "event": "start", "t": 1796165989.3500018}
+{"config": "mmd_o_released_nb20", "event": "end", "returncode": 0, "seconds": 88.814}
+{"config": "mmd_o_table6_nb20", "event": "start", "t": 1796166078.16781}
+{"config": "mmd_o_table6_nb20", "event": "end", "returncode": 0, "seconds": 85.833}

@@ -1,0 +1,1 @@
+{"method": "mmd_d", "generator": "table6", "null": true, "n_b": 40, "trial_seed": 0, "epochs": 1000, "test_sets": 50, "permutations": 200, "final_J": 0.017820941284298897, "rejections": 8, "power": 0.16, "hits": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 1, 0, 1], "seconds": 14.63}

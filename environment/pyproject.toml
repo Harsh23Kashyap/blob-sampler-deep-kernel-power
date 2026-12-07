@@ -1,0 +1,13 @@
+[project]
+name = "dk-tst-blob-check"
+version = "0.1.0"
+requires-python = "==3.12.*"
+dependencies = [
+  "numpy==2.2.6",
+  "torch==2.8.0",
+  "scikit-learn==1.7.2",
+  "pytest==8.4.2",
+]
+
+[tool.uv]
+package = false

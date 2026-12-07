@@ -1,0 +1,156 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": [
+    "blobd-inspector"
+  ],
+  "steps": [
+    {
+      "name": "saved example is a reproduction trial",
+      "actions": [],
+      "expect": [
+        {
+          "text": [
+            "#inspect-summary",
+            "Reproduction, MMD-D"
+          ]
+        },
+        {
+          "count": [
+            "#inspector .strip .hit, #inspector .strip .miss",
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "name": "switch to extension setting",
+      "actions": [
+        {
+          "click": "[data-setting=ext]"
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#inspect-summary",
+            "Extension, MMD-D"
+          ]
+        },
+        {
+          "count": [
+            "#inspector .strip .hit, #inspector .strip .miss",
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "name": "choose MMD-O control",
+      "actions": [
+        {
+          "click": "[data-method=mmd_o]"
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#inspect-summary",
+            "MMD-O"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pick trial seed 1010",
+      "actions": [
+        {
+          "select": [
+            "#seed",
+            "1010"
+          ]
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#inspect-summary",
+            "trial seed 1010"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "back to reproduction, MMD-D",
+      "actions": [
+        {
+          "click": "[data-setting=repro]"
+        },
+        {
+          "click": "[data-method=mmd_d]"
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#inspect-summary",
+            "Reproduction, MMD-D"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "open methods and limits",
+      "actions": [
+        {
+          "click": "#methods summary"
+        }
+      ],
+      "expect": [
+        {
+          "visible": "#methods p"
+        }
+      ]
+    }
+  ],
+  "motion": {
+    "reducedExpect": [
+      {
+        "hidden": "#play"
+      },
+      {
+        "visible": "#motion-note"
+      }
+    ],
+    "play": "#play",
+    "pausedExpect": [
+      {
+        "text": [
+          "#playstate",
+          "paused"
+        ]
+      }
+    ]
+  },
+  "colorSchemes": [
+    "dark"
+  ],
+  "export": {
+    "trigger": "#export",
+    "before": [
+      {
+        "click": "[data-setting=ext]"
+      },
+      {
+        "select": [
+          "#seed",
+          "1020"
+        ]
+      }
+    ],
+    "checker": "python3 website/tools/check_export.py {file}"
+  },
+  "minTabStops": 8
+}

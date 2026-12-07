@@ -1,0 +1,225 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension/mmd_d_released_nb20.jsonl": "bbc0a7688833f5e6c901a96cbaca9b6ea4a4cf3865ebaae995a51ac00f881114",
+  "results/extension/mmd_d_released_nb20.receipt.json.gz": "9432fc62853e79992bd97d8031c6b301b2dadcd870684c61a250e61f5ddb666f",
+  "results/extension/mmd_d_table6_nb20.jsonl": "4d9b793ad5112b1dc27f0ae19c4fa6c1de406a15ae1691e203fe1319c491b950",
+  "results/extension/mmd_d_table6_nb20.receipt.json.gz": "26de2ac000b3ae2dafa382aff50883e97793199e926289aff0b60527cc206dd1",
+  "results/extension/mmd_o_released_nb20.jsonl": "63748518d38f19c4459b9247eaa6b21e461f6f0aef97af808bab470322e46a61",
+  "results/extension/mmd_o_released_nb20.receipt.json.gz": "4028ec56ce6c5774146fb79daccf847d32cc127cf580a7ba78eb1e4371d0e9b0",
+  "results/extension/mmd_o_table6_nb20.jsonl": "7231724f45efdfe0650398fe9b981d360469ec765c07bb1301357c49a9f9e757",
+  "results/extension/mmd_o_table6_nb20.receipt.json.gz": "ccff4f5f73bb0d95288a4fde4423af516a38d4acbb7fee2f0681ce4fa34c31c3",
+  "results/extension/analysis.json": "9d77a6ecb89d7c1bec16e2a1cd92d0f58c271237a7e303272be7879fb1a82822",
+  "results/freeze.json": "642506bada1022eb4c31b1dfbb3cb8cb2a140fb196581f82363ddc1e7fe1757c"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "rows mmd_d_released_nb20",
+   "ok": true,
+   "detail": "35 of 35 rows"
+  },
+  {
+   "name": "seed order and membership mmd_d_released_nb20",
+   "ok": true,
+   "detail": "seeds 1000..1034 ascending"
+  },
+  {
+   "name": "labels mmd_d_released_nb20",
+   "ok": true,
+   "detail": "method, generator, null, n_b match file"
+  },
+  {
+   "name": "settings mmd_d_released_nb20",
+   "ok": true,
+   "detail": "50 test sets, 200 permutations, 1000 epochs"
+  },
+  {
+   "name": "counts mmd_d_released_nb20",
+   "ok": true,
+   "detail": "rejections = sum(hits), power = rejections / 50"
+  },
+  {
+   "name": "receipt stdout match mmd_d_released_nb20",
+   "ok": true,
+   "detail": "per-trial power and final_J equal the receipt's captured stdout"
+  },
+  {
+   "name": "receipt input hashes vs seal mmd_d_released_nb20",
+   "ok": true,
+   "detail": "src/dktst.py and scripts/blob_power.py hashes equal results/freeze.json"
+  },
+  {
+   "name": "rows mmd_d_table6_nb20",
+   "ok": true,
+   "detail": "35 of 35 rows"
+  },
+  {
+   "name": "seed order and membership mmd_d_table6_nb20",
+   "ok": true,
+   "detail": "seeds 1000..1034 ascending"
+  },
+  {
+   "name": "labels mmd_d_table6_nb20",
+   "ok": true,
+   "detail": "method, generator, null, n_b match file"
+  },
+  {
+   "name": "settings mmd_d_table6_nb20",
+   "ok": true,
+   "detail": "50 test sets, 200 permutations, 1000 epochs"
+  },
+  {
+   "name": "counts mmd_d_table6_nb20",
+   "ok": true,
+   "detail": "rejections = sum(hits), power = rejections / 50"
+  },
+  {
+   "name": "receipt stdout match mmd_d_table6_nb20",
+   "ok": true,
+   "detail": "per-trial power and final_J equal the receipt's captured stdout"
+  },
+  {
+   "name": "receipt input hashes vs seal mmd_d_table6_nb20",
+   "ok": true,
+   "detail": "src/dktst.py and scripts/blob_power.py hashes equal results/freeze.json"
+  },
+  {
+   "name": "rows mmd_o_released_nb20",
+   "ok": true,
+   "detail": "35 of 35 rows"
+  },
+  {
+   "name": "seed order and membership mmd_o_released_nb20",
+   "ok": true,
+   "detail": "seeds 1000..1034 ascending"
+  },
+  {
+   "name": "labels mmd_o_released_nb20",
+   "ok": true,
+   "detail": "method, generator, null, n_b match file"
+  },
+  {
+   "name": "settings mmd_o_released_nb20",
+   "ok": true,
+   "detail": "50 test sets, 200 permutations, 1000 epochs"
+  },
+  {
+   "name": "counts mmd_o_released_nb20",
+   "ok": true,
+   "detail": "rejections = sum(hits), power = rejections / 50"
+  },
+  {
+   "name": "receipt stdout match mmd_o_released_nb20",
+   "ok": true,
+   "detail": "per-trial power and final_J equal the receipt's captured stdout"
+  },
+  {
+   "name": "receipt input hashes vs seal mmd_o_released_nb20",
+   "ok": true,
+   "detail": "src/dktst.py and scripts/blob_power.py hashes equal results/freeze.json"
+  },
+  {
+   "name": "rows mmd_o_table6_nb20",
+   "ok": true,
+   "detail": "35 of 35 rows"
+  },
+  {
+   "name": "seed order and membership mmd_o_table6_nb20",
+   "ok": true,
+   "detail": "seeds 1000..1034 ascending"
+  },
+  {
+   "name": "labels mmd_o_table6_nb20",
+   "ok": true,
+   "detail": "method, generator, null, n_b match file"
+  },
+  {
+   "name": "settings mmd_o_table6_nb20",
+   "ok": true,
+   "detail": "50 test sets, 200 permutations, 1000 epochs"
+  },
+  {
+   "name": "counts mmd_o_table6_nb20",
+   "ok": true,
+   "detail": "rejections = sum(hits), power = rejections / 50"
+  },
+  {
+   "name": "receipt stdout match mmd_o_table6_nb20",
+   "ok": true,
+   "detail": "per-trial power and final_J equal the receipt's captured stdout"
+  },
+  {
+   "name": "receipt input hashes vs seal mmd_o_table6_nb20",
+   "ok": true,
+   "detail": "src/dktst.py and scripts/blob_power.py hashes equal results/freeze.json"
+  },
+  {
+   "name": "mmd_d mean, counts, verdict vs analysis.json",
+   "ok": true,
+   "detail": "recomputed mean -0.016571, discordant 451, verdict inconclusive"
+  },
+  {
+   "name": "mmd_d p and 95% interval within Monte Carlo tolerance",
+   "ok": true,
+   "detail": "p 0.470 vs 0.462; ci [-0.0577, 0.0263] vs [-0.0583, 0.0269]"
+  },
+  {
+   "name": "mmd_o mean, counts, verdict vs analysis.json",
+   "ok": true,
+   "detail": "recomputed mean 0.017143, discordant 412, verdict inconclusive"
+  },
+  {
+   "name": "mmd_o p and 95% interval within Monte Carlo tolerance",
+   "ok": true,
+   "detail": "p 0.495 vs 0.482; ci [-0.0246, 0.0646] vs [-0.0246, 0.0651]"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder two trials",
+   "rejected": true
+  },
+  {
+   "name": "score change in one trial (consistent edit)",
+   "rejected": true
+  },
+  {
+   "name": "membership change: replace trial 1034 with 1035",
+   "rejected": true
+  },
+  {
+   "name": "label flip: swap one trial between released and table6 arms",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": -0.016571428571428574,
+  "mmd_d": {
+   "n_pairs": 35,
+   "mean_diff": -0.016571428571428574,
+   "ci95": [
+    -0.057714285714285725,
+    0.02628571428571429
+   ],
+   "p_signflip": 0.46995300469953005,
+   "discordant_test_pairs": 451,
+   "mean_a": 0.4382857142857143,
+   "mean_b": 0.45485714285714285,
+   "verdict": "inconclusive"
+  },
+  "mmd_o": {
+   "n_pairs": 35,
+   "mean_diff": 0.01714285714285714,
+   "ci95": [
+    -0.024571428571428567,
+    0.06457142857142857
+   ],
+   "p_signflip": 0.49495050494950504,
+   "discordant_test_pairs": 412,
+   "mean_a": 0.5308571428571429,
+   "mean_b": 0.5137142857142857,
+   "verdict": "inconclusive"
+  }
+ }
+}

@@ -1,0 +1,8 @@
+# Structural numbers that are not results: chart axis ticks, the 2 standard deviation ellipse scale and the +1 p-value correction.
+0
+0.1
+0.2
+0.3
+1
+2
+0.4
