@@ -1,5 +1,7 @@
 # Deep-kernel two-sample test power on Blob: a reproduction and a sampler-setting comparison
 
+[Study website](https://harsh23kashyap.github.io/blob-sampler-deep-kernel-power/)
+
 An independent study of "Learning Deep Kernels for Non-Parametric Two-Sample Tests" by Liu, Xu, Lu, Zhang, Gretton and Sutherland (ICML 2020, arXiv 2002.09116v3), using the authors' DK-for-TST code at commit 1c4065e (MIT).
 
 ## Paper question
