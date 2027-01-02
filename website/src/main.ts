@@ -151,12 +151,12 @@ function render(data: Study): void {
     <div class="hero-text">
       <p class="kicker">Reproduction and one paired experiment on the Blob-D benchmark</p>
       <h1>Can a learned deep kernel make a <span class="nw">two-sample</span> test more powerful?</h1>
-      <p class="lede">Liu, Xu, Lu, Zhang, Gretton and Sutherland train a deep network inside the kernel of an MMD two-sample test, choosing it to make the test detect a difference between two distributions as often as possible. On Blob-D, their hardest synthetic benchmark, they report that the learned kernel (MMD-D) detects the difference almost every time. I reran that experiment on a CPU with the released code's training loop and sampler.</p>
-      <div class="finding">
-        <h2 class="h-small">Reproduction at n_b&nbsp;=&nbsp;40, <span class="nw">MMD-D</span>, released sampler, development seeds</h2>
+      <p class="lede">Across 35 paired Blob-D trials, the learned test detected a difference in 43.8% of test sets with the released sampler and 45.5% with the sampler described in Table 6. The interval included zero and was too wide to establish a tie.</p>
+      <p><a class="action" href="#inspector" id="open-example">Compare both samplers on a saved trial</a></p>
+      <details class="finding">
+        <summary>See the separate reproduction at n_b = 40</summary>
         ${cite(data, "C7")}
-      </div>
-      <p><a class="action" href="#inspector" id="open-example">Open this trial in the inspector</a></p>
+      </details>
     </div>
     <figure class="hero-plate">
       <figcaption>
@@ -223,7 +223,7 @@ function render(data: Study): void {
     </div>
   </section>
 
-  <section id="inspector" aria-labelledby="insp-h" class="inspector">
+  <section id="inspector" tabindex="-1" aria-labelledby="insp-h" class="inspector">
     <h2 id="insp-h">Trial inspector</h2>
     <p class="prose">Pick a setting, a method and a trial. Each mark is one test set: filled where the test rejected the null. In the extension, the two rows are the two settings on the same seed, and ringed marks are where they disagree. Counts come from the raw trial records.</p>
     <div class="controls">
@@ -321,8 +321,9 @@ function render(data: Study): void {
   app.querySelectorAll<HTMLButtonElement>("[data-setting]").forEach((b) => b.addEventListener("click", () => { setting = b.dataset.setting as Setting; reset(); }));
   select.addEventListener("change", () => { seedIdx = Math.max(0, seeds().indexOf(Number(select.value))); update(); });
   app.querySelector("#open-example")!.addEventListener("click", () => {
-    setting = "repro"; method = "mmd_d"; writePrefs(PREFS_KEY, { setting, method });
-    makePlayback(); seedIdx = exampleIdx; fillSeeds(); update();
+    setting = "ext";
+    method = "mmd_d";
+    reset();
   });
 
   makePlayback();
